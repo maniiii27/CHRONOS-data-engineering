@@ -23,6 +23,9 @@ env/
 # Approved reference datasets
 !data/reference/dim_country.csv
 !data/reference/un_country_source.csv
+# Approved OWID review controls
+!evidence/scraping/owid_crosswalk_approved.csv
+!evidence/scraping/owid_year_review_approved.csv
 *.parquet
 *.xlsx
 *.zip

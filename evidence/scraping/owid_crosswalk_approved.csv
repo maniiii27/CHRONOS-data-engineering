@@ -1,0 +1,206 @@
+country_name,entity_id,decision,reason
+Afghanistan,AFG,MAP,Exact source-country-name match; mapping approved by Jeetu
+Albania,ALB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Algeria,DZA,MAP,Exact source-country-name match; mapping approved by Jeetu
+American Samoa,,EXCLUDE,No confirmed matching entity in dim_country; excluded with team approval
+Andorra,AND,MAP,Exact source-country-name match; mapping approved by Jeetu
+Angola,AGO,MAP,Exact source-country-name match; mapping approved by Jeetu
+Antigua and Barbuda,ATG,MAP,Exact source-country-name match; mapping approved by Jeetu
+Argentina,ARG,MAP,Exact source-country-name match; mapping approved by Jeetu
+Armenia,ARM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Aruba,ABW,MAP,Exact source-country-name match; mapping approved by Jeetu
+Australia,AUS,MAP,Exact source-country-name match; mapping approved by Jeetu
+Austria,AUT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Azerbaijan,AZE,MAP,Exact source-country-name match; mapping approved by Jeetu
+Bahamas,BHS,MAP,Exact source-country-name match; mapping approved by Jeetu
+Bahrain,BHR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Bangladesh,BGD,MAP,Exact source-country-name match; mapping approved by Jeetu
+Barbados,BRB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Belarus,BLR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Belgium,BEL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Belize,BLZ,MAP,Exact source-country-name match; mapping approved by Jeetu
+Benin,BEN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Bermuda,BMU,MAP,Exact source-country-name match; mapping approved by Jeetu
+Bhutan,BTN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Bolivia,BOL,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Bosnia and Herzegovina,BIH,MAP,Exact source-country-name match; mapping approved by Jeetu
+Botswana,BWA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Brazil,BRA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Brunei,BRN,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Bulgaria,BGR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Burkina Faso,BFA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Burundi,BDI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Cambodia,KHM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Cameroon,CMR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Canada,CAN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Cape Verde,CPV,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Central African Republic,CAF,MAP,Exact source-country-name match; mapping approved by Jeetu
+Chad,TCD,MAP,Exact source-country-name match; mapping approved by Jeetu
+Chile,CHL,MAP,Exact source-country-name match; mapping approved by Jeetu
+China,CHN,MAP,World Bank WDI CHN geographical definition; provisional source alignment with mainland China.
+Colombia,COL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Comoros,COM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Congo,COG,MAP,Exact source-country-name match; mapping approved by Jeetu
+Costa Rica,CRI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Cote d'Ivoire,CIV,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Croatia,HRV,MAP,Exact source-country-name match; mapping approved by Jeetu
+Cuba,CUB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Cyprus,CYP,MAP,Exact source-country-name match; mapping approved by Jeetu
+Czechia,CZE,MAP,Exact source-country-name match; mapping approved by Jeetu
+Democratic Republic of Congo,COD,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Denmark,DNK,MAP,Exact source-country-name match; mapping approved by Jeetu
+Djibouti,DJI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Dominica,DMA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Dominican Republic,DOM,MAP,Exact source-country-name match; mapping approved by Jeetu
+East Timor,TLS,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Ecuador,ECU,MAP,Exact source-country-name match; mapping approved by Jeetu
+Egypt,EGY,MAP,Exact source-country-name match; mapping approved by Jeetu
+El Salvador,SLV,MAP,Exact source-country-name match; mapping approved by Jeetu
+Equatorial Guinea,GNQ,MAP,Exact source-country-name match; mapping approved by Jeetu
+Eritrea,ERI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Estonia,EST,MAP,Exact source-country-name match; mapping approved by Jeetu
+Eswatini,SWZ,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Ethiopia,ETH,MAP,Exact source-country-name match; mapping approved by Jeetu
+Faroe Islands,,EXCLUDE,No confirmed matching entity in dim_country; excluded with team approval
+Fiji,FJI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Finland,FIN,MAP,Exact source-country-name match; mapping approved by Jeetu
+France,FRA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Gabon,GAB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Gambia,GMB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Georgia,GEO,MAP,Exact source-country-name match; mapping approved by Jeetu
+Germany,DEU,MAP,Exact source-country-name match; mapping approved by Jeetu
+Ghana,GHA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Greece,GRC,MAP,Exact source-country-name match; mapping approved by Jeetu
+Greenland,GRL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Grenada,GRD,MAP,Exact source-country-name match; mapping approved by Jeetu
+Guam,,EXCLUDE,No confirmed matching entity in dim_country; excluded with team approval
+Guatemala,GTM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Guinea,GIN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Guinea-Bissau,GNB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Guyana,GUY,MAP,Exact source-country-name match; mapping approved by Jeetu
+Haiti,HTI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Honduras,HND,MAP,Exact source-country-name match; mapping approved by Jeetu
+Hong Kong,HKG,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Hungary,HUN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Iceland,ISL,MAP,Exact source-country-name match; mapping approved by Jeetu
+India,IND,MAP,Exact source-country-name match; mapping approved by Jeetu
+Indonesia,IDN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Iran,IRN,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Iraq,IRQ,MAP,Exact source-country-name match; mapping approved by Jeetu
+Ireland,IRL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Israel,ISR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Italy,ITA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Jamaica,JAM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Japan,JPN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Jordan,JOR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Kazakhstan,KAZ,MAP,Exact source-country-name match; mapping approved by Jeetu
+Kenya,KEN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Kiribati,KIR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Kosovo,AREA_KOSOVO,MAP,Exact source-country-name match; mapping approved by Jeetu
+Kuwait,KWT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Kyrgyzstan,KGZ,MAP,Exact source-country-name match; mapping approved by Jeetu
+Laos,LAO,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Latvia,LVA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Lebanon,LBN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Lesotho,LSO,MAP,Exact source-country-name match; mapping approved by Jeetu
+Liberia,LBR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Libya,LBY,MAP,Exact source-country-name match; mapping approved by Jeetu
+Liechtenstein,LIE,MAP,Exact source-country-name match; mapping approved by Jeetu
+Lithuania,LTU,MAP,Exact source-country-name match; mapping approved by Jeetu
+Luxembourg,LUX,MAP,Exact source-country-name match; mapping approved by Jeetu
+Macao,MAC,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Madagascar,MDG,MAP,Exact source-country-name match; mapping approved by Jeetu
+Malawi,MWI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Malaysia,MYS,MAP,Exact source-country-name match; mapping approved by Jeetu
+Maldives,MDV,MAP,Exact source-country-name match; mapping approved by Jeetu
+Mali,MLI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Malta,MLT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Marshall Islands,MHL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Mauritania,MRT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Mauritius,MUS,MAP,Exact source-country-name match; mapping approved by Jeetu
+Mexico,MEX,MAP,Exact source-country-name match; mapping approved by Jeetu
+Micronesia (country),FSM,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Moldova,MDA,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Monaco,MCO,MAP,Exact source-country-name match; mapping approved by Jeetu
+Mongolia,MNG,MAP,Exact source-country-name match; mapping approved by Jeetu
+Montenegro,MNE,MAP,Exact source-country-name match; mapping approved by Jeetu
+Morocco,MAR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Mozambique,MOZ,MAP,Exact source-country-name match; mapping approved by Jeetu
+Myanmar,MMR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Namibia,NAM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Nauru,NRU,MAP,Exact source-country-name match; mapping approved by Jeetu
+Nepal,NPL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Netherlands,NLD,MAP,Exact source-country-name match; mapping approved by Jeetu
+New Zealand,NZL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Nicaragua,NIC,MAP,Exact source-country-name match; mapping approved by Jeetu
+Niger,NER,MAP,Exact source-country-name match; mapping approved by Jeetu
+Nigeria,NGA,MAP,Exact source-country-name match; mapping approved by Jeetu
+North Korea,PRK,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+North Macedonia,MKD,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Norway,NOR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Oman,OMN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Pakistan,PAK,MAP,Exact source-country-name match; mapping approved by Jeetu
+Palau,PLW,MAP,Exact source-country-name match; mapping approved by Jeetu
+Palestine,PSE,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Panama,PAN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Papua New Guinea,PNG,MAP,Exact source-country-name match; mapping approved by Jeetu
+Paraguay,PRY,MAP,Exact source-country-name match; mapping approved by Jeetu
+Peru,PER,MAP,Exact source-country-name match; mapping approved by Jeetu
+Philippines,PHL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Poland,POL,MAP,Exact source-country-name match; mapping approved by Jeetu
+Portugal,PRT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Puerto Rico,PRI,MAP,Exact source-country-name match; mapping approved by Jeetu
+Qatar,QAT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Romania,ROU,MAP,Exact source-country-name match; mapping approved by Jeetu
+Russia,RUS,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Rwanda,RWA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Saint Kitts and Nevis,KNA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Saint Lucia,LCA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Saint Vincent and the Grenadines,VCT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Samoa,WSM,MAP,Exact source-country-name match; mapping approved by Jeetu
+San Marino,SMR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Sao Tome and Principe,STP,MAP,Exact source-country-name match; mapping approved by Jeetu
+Saudi Arabia,SAU,MAP,Exact source-country-name match; mapping approved by Jeetu
+Senegal,SEN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Serbia,SRB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Seychelles,SYC,MAP,Exact source-country-name match; mapping approved by Jeetu
+Sierra Leone,SLE,MAP,Exact source-country-name match; mapping approved by Jeetu
+Singapore,SGP,MAP,Exact source-country-name match; mapping approved by Jeetu
+Slovakia,SVK,MAP,Exact source-country-name match; mapping approved by Jeetu
+Slovenia,SVN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Solomon Islands,SLB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Somalia,SOM,MAP,Exact source-country-name match; mapping approved by Jeetu
+South Africa,ZAF,MAP,Exact source-country-name match; mapping approved by Jeetu
+South Korea,KOR,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+South Sudan,SSD,MAP,Exact source-country-name match; mapping approved by Jeetu
+Spain,ESP,MAP,Exact source-country-name match; mapping approved by Jeetu
+Sri Lanka,LKA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Sudan,SDN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Suriname,SUR,MAP,Exact source-country-name match; mapping approved by Jeetu
+Sweden,SWE,MAP,Exact source-country-name match; mapping approved by Jeetu
+Switzerland,CHE,MAP,Exact source-country-name match; mapping approved by Jeetu
+Syria,SYR,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Tajikistan,TJK,MAP,Exact source-country-name match; mapping approved by Jeetu
+Tanzania,,EXCLUDE,No confirmed matching entity in dim_country; excluded with team approval
+Thailand,THA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Togo,TGO,MAP,Exact source-country-name match; mapping approved by Jeetu
+Tonga,TON,MAP,Exact source-country-name match; mapping approved by Jeetu
+Trinidad and Tobago,TTO,MAP,Exact source-country-name match; mapping approved by Jeetu
+Tunisia,TUN,MAP,Exact source-country-name match; mapping approved by Jeetu
+Turkey,TUR,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Turkmenistan,TKM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Tuvalu,TUV,MAP,Exact source-country-name match; mapping approved by Jeetu
+Uganda,UGA,MAP,Exact source-country-name match; mapping approved by Jeetu
+Ukraine,UKR,MAP,Exact source-country-name match; mapping approved by Jeetu
+United Arab Emirates,ARE,MAP,Exact source-country-name match; mapping approved by Jeetu
+United Kingdom,GBR,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+United States,USA,MAP,Exact source-country-name match; mapping approved by Jeetu
+United States Virgin Islands,,EXCLUDE,No confirmed matching entity in dim_country; excluded with team approval
+Uruguay,URY,MAP,Exact source-country-name match; mapping approved by Jeetu
+Uzbekistan,UZB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Vanuatu,VUT,MAP,Exact source-country-name match; mapping approved by Jeetu
+Venezuela,VEN,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Vietnam,VNM,MAP,Explicit geographical name alias matched to existing CHRONOS country dimension; ranking policy inherited from dimension
+Yemen,YEM,MAP,Exact source-country-name match; mapping approved by Jeetu
+Zambia,ZMB,MAP,Exact source-country-name match; mapping approved by Jeetu
+Zimbabwe,ZWE,MAP,Exact source-country-name match; mapping approved by Jeetu

@@ -20,6 +20,9 @@ env/
 
 # Local data and large generated files
 *.csv
+# Approved reference datasets
+!data/reference/dim_country.csv
+!data/reference/un_country_source.csv
 *.parquet
 *.xlsx
 *.zip

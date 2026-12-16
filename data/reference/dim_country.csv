@@ -1,0 +1,251 @@
+entity_id,source_country_name,country_name,iso_alpha2,iso_alpha3,m49_code,entity_type,include_in_country_ranking
+AFG,Afghanistan,Afghanistan,AF,AFG,004,country,true
+REG_002,Africa,Africa,,,002,region,false
+ALB,Albania,Albania,AL,ALB,008,country,true
+DZA,Algeria,Algeria,DZ,DZA,012,country,true
+REG_019,Americas,Americas,,,019,region,false
+AND,Andorra,Andorra,AD,AND,020,country,true
+AGO,Angola,Angola,AO,AGO,024,country,true
+AIA,Anguilla,Anguilla,AI,AIA,660,territory,false
+ATG,Antigua and Barbuda,Antigua and Barbuda,AG,ATG,028,country,true
+ARG,Argentina,Argentina,AR,ARG,032,country,true
+ARM,Armenia,Armenia,AM,ARM,051,country,true
+ABW,Aruba,Aruba,AW,ABW,533,territory,false
+REG_142,Asia,Asia,,,142,region,false
+AUS,Australia,Australia,AU,AUS,036,country,true
+REG_053,Australia and New Zealand,Australia and New Zealand,,,053,region,false
+AUT,Austria,Austria,AT,AUT,040,country,true
+AZE,Azerbaijan,Azerbaijan,AZ,AZE,031,country,true
+BHS,Bahamas,Bahamas,BS,BHS,044,country,true
+BHR,Bahrain,Bahrain,BH,BHR,048,country,true
+BGD,Bangladesh,Bangladesh,BD,BGD,050,country,true
+BRB,Barbados,Barbados,BB,BRB,052,country,true
+BLR,Belarus,Belarus,BY,BLR,112,country,true
+BEL,Belgium,Belgium,BE,BEL,056,country,true
+BLZ,Belize,Belize,BZ,BLZ,084,country,true
+BEN,Benin,Benin,BJ,BEN,204,country,true
+BMU,Bermuda,Bermuda,BM,BMU,060,territory,false
+BTN,Bhutan,Bhutan,BT,BTN,064,country,true
+BOL,Bolivia (Plurinational State of),Bolivia,BO,BOL,068,country,true
+BIH,Bosnia and Herzegovina,Bosnia and Herzegovina,BA,BIH,070,country,true
+BWA,Botswana,Botswana,BW,BWA,072,country,true
+BRA,Brazil,Brazil,BR,BRA,076,country,true
+VGB,British Virgin Islands,British Virgin Islands,VG,VGB,092,territory,false
+BRN,Brunei Darussalam,Brunei Darussalam,BN,BRN,096,country,true
+BGR,Bulgaria,Bulgaria,BG,BGR,100,country,true
+BFA,Burkina Faso,Burkina Faso,BF,BFA,854,country,true
+BDI,Burundi,Burundi,BI,BDI,108,country,true
+CPV,Cabo Verde,Cabo Verde,CV,CPV,132,country,true
+KHM,Cambodia,Cambodia,KH,KHM,116,country,true
+CMR,Cameroon,Cameroon,CM,CMR,120,country,true
+CAN,Canada,Canada,CA,CAN,124,country,true
+REG_029,Caribbean,Caribbean,,,029,region,false
+CYM,Cayman Islands,Cayman Islands,KY,CYM,136,territory,false
+CAF,Central African Republic,Central African Republic,CF,CAF,140,country,true
+REG_013,Central America,Central America,,,013,region,false
+REG_143,Central Asia,Central Asia,,,143,region,false
+TCD,Chad,Chad,TD,TCD,148,country,true
+CHL,Chile,Chile,CL,CHL,152,country,true
+CHN,China (mainland),China (mainland),CN,CHN,156,country,true
+HKG,"China, Hong Kong SAR",Hong Kong SAR,HK,HKG,344,territory,false
+MAC,"China, Macao Special Administrative Region",Macao SAR,MO,MAC,446,territory,false
+COL,Colombia,Colombia,CO,COL,170,country,true
+COM,Comoros,Comoros,KM,COM,174,country,true
+COG,Congo,Congo,CG,COG,178,country,true
+COK,Cook Islands,Cook Islands,CK,COK,184,special_area,false
+CRI,Costa Rica,Costa Rica,CR,CRI,188,country,true
+HRV,Croatia,Croatia,HR,HRV,191,country,true
+CUB,Cuba,Cuba,CU,CUB,192,country,true
+CUW,Curaçao,Curaçao,CW,CUW,531,territory,false
+CYP,Cyprus,Cyprus,CY,CYP,196,country,true
+CZE,Czechia,Czechia,CZ,CZE,203,country,true
+CIV,Côte d'Ivoire,Côte d'Ivoire,CI,CIV,384,country,true
+PRK,Democratic People's Republic of Korea,North Korea,KP,PRK,408,country,true
+COD,Democratic Republic of the Congo,Democratic Republic of the Congo,CD,COD,180,country,true
+DNK,Denmark,Denmark,DK,DNK,208,country,true
+DJI,Djibouti,Djibouti,DJ,DJI,262,country,true
+DMA,Dominica,Dominica,DM,DMA,212,country,true
+DOM,Dominican Republic,Dominican Republic,DO,DOM,214,country,true
+REG_014,Eastern Africa,Eastern Africa,,,014,region,false
+REG_030,Eastern Asia,Eastern Asia,,,030,region,false
+REG_151,Eastern Europe,Eastern Europe,,,151,region,false
+ECU,Ecuador,Ecuador,EC,ECU,218,country,true
+EGY,Egypt,Egypt,EG,EGY,818,country,true
+SLV,El Salvador,El Salvador,SV,SLV,222,country,true
+GNQ,Equatorial Guinea,Equatorial Guinea,GQ,GNQ,226,country,true
+ERI,Eritrea,Eritrea,ER,ERI,232,country,true
+EST,Estonia,Estonia,EE,EST,233,country,true
+ETH,Ethiopia,Ethiopia,ET,ETH,231,country,true
+REG_150,Europe,Europe,,,150,region,false
+FJI,Fiji,Fiji,FJ,FJI,242,country,true
+FIN,Finland,Finland,FI,FIN,246,country,true
+HIST_CSK,Former Czechoslovakia,Former Czechoslovakia,,,,historical,false
+HIST_ETH,Former Ethiopia,Former Ethiopia,,,,historical,false
+HIST_ANT,Former Netherlands Antilles,Former Netherlands Antilles,,,,historical,false
+HIST_SDN,Former Sudan,Former Sudan,,,,historical,false
+HIST_USSR,Former USSR,Former USSR,,,,historical,false
+HIST_YUG,Former Yugoslavia,Former Yugoslavia,,,,historical,false
+FRA,France,France,FR,FRA,250,country,true
+PYF,French Polynesia,French Polynesia,PF,PYF,258,territory,false
+GAB,Gabon,Gabon,GA,GAB,266,country,true
+GMB,Gambia,Gambia,GM,GMB,270,country,true
+GEO,Georgia,Georgia,GE,GEO,268,country,true
+DEU,Germany,Germany,DE,DEU,276,country,true
+GHA,Ghana,Ghana,GH,GHA,288,country,true
+GRC,Greece,Greece,GR,GRC,300,country,true
+GRL,Greenland,Greenland,GL,GRL,304,territory,false
+GRD,Grenada,Grenada,GD,GRD,308,country,true
+GTM,Guatemala,Guatemala,GT,GTM,320,country,true
+GIN,Guinea,Guinea,GN,GIN,324,country,true
+GNB,Guinea-Bissau,Guinea-Bissau,GW,GNB,624,country,true
+GUY,Guyana,Guyana,GY,GUY,328,country,true
+HTI,Haiti,Haiti,HT,HTI,332,country,true
+HND,Honduras,Honduras,HN,HND,340,country,true
+HUN,Hungary,Hungary,HU,HUN,348,country,true
+ISL,Iceland,Iceland,IS,ISL,352,country,true
+IND,India,India,IN,IND,356,country,true
+IDN,Indonesia,Indonesia,ID,IDN,360,country,true
+IRN,"Iran, Islamic Republic of",Iran,IR,IRN,364,country,true
+IRQ,Iraq,Iraq,IQ,IRQ,368,country,true
+IRL,Ireland,Ireland,IE,IRL,372,country,true
+ISR,Israel,Israel,IL,ISR,376,country,true
+ITA,Italy,Italy,IT,ITA,380,country,true
+JAM,Jamaica,Jamaica,JM,JAM,388,country,true
+JPN,Japan,Japan,JP,JPN,392,country,true
+JOR,Jordan,Jordan,JO,JOR,400,country,true
+KAZ,Kazakhstan,Kazakhstan,KZ,KAZ,398,country,true
+KEN,Kenya,Kenya,KE,KEN,404,country,true
+SWZ,Kingdom of Eswatini,Eswatini,SZ,SWZ,748,country,true
+KIR,Kiribati,Kiribati,KI,KIR,296,country,true
+AREA_KOSOVO,Kosovo,Kosovo,,,,special_area,false
+KWT,Kuwait,Kuwait,KW,KWT,414,country,true
+KGZ,Kyrgyzstan,Kyrgyzstan,KG,KGZ,417,country,true
+LAO,Lao People's Democratic Republic,Laos,LA,LAO,418,country,true
+REG_419,Latin America and the Caribbean,Latin America and the Caribbean,,,419,region,false
+LVA,Latvia,Latvia,LV,LVA,428,country,true
+LBN,Lebanon,Lebanon,LB,LBN,422,country,true
+LSO,Lesotho,Lesotho,LS,LSO,426,country,true
+LBR,Liberia,Liberia,LR,LBR,430,country,true
+LBY,Libya,Libya,LY,LBY,434,country,true
+LIE,Liechtenstein,Liechtenstein,LI,LIE,438,country,true
+LTU,Lithuania,Lithuania,LT,LTU,440,country,true
+LUX,Luxembourg,Luxembourg,LU,LUX,442,country,true
+MDG,Madagascar,Madagascar,MG,MDG,450,country,true
+MWI,Malawi,Malawi,MW,MWI,454,country,true
+MYS,Malaysia,Malaysia,MY,MYS,458,country,true
+MDV,Maldives,Maldives,MV,MDV,462,country,true
+MLI,Mali,Mali,ML,MLI,466,country,true
+MLT,Malta,Malta,MT,MLT,470,country,true
+MHL,Marshall Islands,Marshall Islands,MH,MHL,584,country,true
+MRT,Mauritania,Mauritania,MR,MRT,478,country,true
+MUS,Mauritius,Mauritius,MU,MUS,480,country,true
+REG_054,Melanesia,Melanesia,,,054,region,false
+MEX,Mexico,Mexico,MX,MEX,484,country,true
+REG_057,Micronesia,Micronesia,,,057,region,false
+FSM,Micronesia (Federated States of),Federated States of Micronesia,FM,FSM,583,country,true
+REG_017,Middle Africa,Middle Africa,,,017,region,false
+MCO,Monaco,Monaco,MC,MCO,492,country,true
+MNG,Mongolia,Mongolia,MN,MNG,496,country,true
+MNE,Montenegro,Montenegro,ME,MNE,499,country,true
+MSR,Montserrat,Montserrat,MS,MSR,500,territory,false
+MAR,Morocco,Morocco,MA,MAR,504,country,true
+MOZ,Mozambique,Mozambique,MZ,MOZ,508,country,true
+MMR,Myanmar,Myanmar,MM,MMR,104,country,true
+NAM,Namibia,Namibia,NA,NAM,516,country,true
+NRU,Nauru,Nauru,NR,NRU,520,country,true
+NPL,Nepal,Nepal,NP,NPL,524,country,true
+NLD,Netherlands,Netherlands,NL,NLD,528,country,true
+NCL,New Caledonia,New Caledonia,NC,NCL,540,territory,false
+NZL,New Zealand,New Zealand,NZ,NZL,554,country,true
+NIC,Nicaragua,Nicaragua,NI,NIC,558,country,true
+NER,Niger,Niger,NE,NER,562,country,true
+NGA,Nigeria,Nigeria,NG,NGA,566,country,true
+REG_015,Northern Africa,Northern Africa,,,015,region,false
+REG_021,Northern America,Northern America,,,021,region,false
+REG_154,Northern Europe,Northern Europe,,,154,region,false
+NOR,Norway,Norway,NO,NOR,578,country,true
+REG_009,Oceania,Oceania,,,009,region,false
+OMN,Oman,Oman,OM,OMN,512,country,true
+PAK,Pakistan,Pakistan,PK,PAK,586,country,true
+PLW,Palau,Palau,PW,PLW,585,country,true
+PAN,Panama,Panama,PA,PAN,591,country,true
+PNG,Papua New Guinea,Papua New Guinea,PG,PNG,598,country,true
+PRY,Paraguay,Paraguay,PY,PRY,600,country,true
+PER,Peru,Peru,PE,PER,604,country,true
+PHL,Philippines,Philippines,PH,PHL,608,country,true
+POL,Poland,Poland,PL,POL,616,country,true
+REG_061,Polynesia,Polynesia,,,061,region,false
+PRT,Portugal,Portugal,PT,PRT,620,country,true
+PRI,Puerto Rico,Puerto Rico,PR,PRI,630,territory,false
+QAT,Qatar,Qatar,QA,QAT,634,country,true
+KOR,Republic of Korea,South Korea,KR,KOR,410,country,true
+MDA,Republic of Moldova,Moldova,MD,MDA,498,country,true
+MKD,Republic of North Macedonia,North Macedonia,MK,MKD,807,country,true
+ROU,Romania,Romania,RO,ROU,642,country,true
+RUS,Russian Federation,Russia,RU,RUS,643,country,true
+RWA,Rwanda,Rwanda,RW,RWA,646,country,true
+KNA,Saint Kitts and Nevis,Saint Kitts and Nevis,KN,KNA,659,country,true
+LCA,Saint Lucia,Saint Lucia,LC,LCA,662,country,true
+VCT,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,VC,VCT,670,country,true
+WSM,Samoa,Samoa,WS,WSM,882,country,true
+SMR,San Marino,San Marino,SM,SMR,674,country,true
+STP,Sao Tome and Principe,Sao Tome and Principe,ST,STP,678,country,true
+SAU,Saudi Arabia,Saudi Arabia,SA,SAU,682,country,true
+SEN,Senegal,Senegal,SN,SEN,686,country,true
+SRB,Serbia,Serbia,RS,SRB,688,country,true
+SYC,Seychelles,Seychelles,SC,SYC,690,country,true
+SLE,Sierra Leone,Sierra Leone,SL,SLE,694,country,true
+SGP,Singapore,Singapore,SG,SGP,702,country,true
+SXM,Sint Maarten (Dutch part),Sint Maarten (Dutch part),SX,SXM,534,territory,false
+SVK,Slovakia,Slovakia,SK,SVK,703,country,true
+SVN,Slovenia,Slovenia,SI,SVN,705,country,true
+SLB,Solomon Islands,Solomon Islands,SB,SLB,090,country,true
+SOM,Somalia,Somalia,SO,SOM,706,country,true
+ZAF,South Africa,South Africa,ZA,ZAF,710,country,true
+REG_005,South America,South America,,,005,region,false
+SSD,South Sudan,South Sudan,SS,SSD,728,country,true
+REG_035,South-Eastern Asia,South-Eastern Asia,,,035,region,false
+REG_018,Southern Africa,Southern Africa,,,018,region,false
+REG_034,Southern Asia,Southern Asia,,,034,region,false
+REG_039,Southern Europe,Southern Europe,,,039,region,false
+ESP,Spain,Spain,ES,ESP,724,country,true
+LKA,Sri Lanka,Sri Lanka,LK,LKA,144,country,true
+PSE,State of Palestine,State of Palestine,PS,PSE,275,country,true
+REG_202,Sub-Saharan Africa,Sub-Saharan Africa,,,202,region,false
+SDN,Sudan,Sudan,SD,SDN,729,country,true
+SUR,Suriname,Suriname,SR,SUR,740,country,true
+SWE,Sweden,Sweden,SE,SWE,752,country,true
+CHE,Switzerland,Switzerland,CH,CHE,756,country,true
+SYR,Syrian Arab Republic,Syrian Arab Republic,SY,SYR,760,country,true
+TJK,Tajikistan,Tajikistan,TJ,TJK,762,country,true
+THA,Thailand,Thailand,TH,THA,764,country,true
+TLS,Timor-Leste,Timor-Leste,TL,TLS,626,country,true
+TGO,Togo,Togo,TG,TGO,768,country,true
+TON,Tonga,Tonga,TO,TON,776,country,true
+TTO,Trinidad and Tobago,Trinidad and Tobago,TT,TTO,780,country,true
+TUN,Tunisia,Tunisia,TN,TUN,788,country,true
+TKM,Turkmenistan,Turkmenistan,TM,TKM,795,country,true
+TCA,Turks and Caicos Islands,Turks and Caicos Islands,TC,TCA,796,territory,false
+TUV,Tuvalu,Tuvalu,TV,TUV,798,country,true
+TUR,Türkiye,Türkiye,TR,TUR,792,country,true
+UGA,Uganda,Uganda,UG,UGA,800,country,true
+UKR,Ukraine,Ukraine,UA,UKR,804,country,true
+ARE,United Arab Emirates,United Arab Emirates,AE,ARE,784,country,true
+GBR,United Kingdom of Great Britain and Northern Ireland,United Kingdom,GB,GBR,826,country,true
+TZA_MAINLAND,United Republic of Tanzania: Mainland,Tanzania Mainland,,,,subnational,false
+TZA_ZANZIBAR,United Republic of Tanzania: Zanzibar,Zanzibar,,,,subnational,false
+USA,United States,United States,US,USA,840,country,true
+URY,Uruguay,Uruguay,UY,URY,858,country,true
+UZB,Uzbekistan,Uzbekistan,UZ,UZB,860,country,true
+VUT,Vanuatu,Vanuatu,VU,VUT,548,country,true
+VEN,Venezuela (Bolivarian Republic of),Venezuela,VE,VEN,862,country,true
+VNM,Viet Nam,Vietnam,VN,VNM,704,country,true
+REG_011,Western Africa,Western Africa,,,011,region,false
+REG_145,Western Asia,Western Asia,,,145,region,false
+REG_155,Western Europe,Western Europe,,,155,region,false
+GLOBAL_001,World,World,,,001,global,false
+YEM,Yemen,Yemen,YE,YEM,887,country,true
+HIST_YMD,Yemen: Former Democratic Yemen,Yemen: Former Democratic Yemen,,,,historical,false
+HIST_YAR,Yemen: Former Yemen Arab Republic,Yemen: Former Yemen Arab Republic,,,,historical,false
+ZMB,Zambia,Zambia,ZM,ZMB,894,country,true
+ZWE,Zimbabwe,Zimbabwe,ZW,ZWE,716,country,true

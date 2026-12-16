@@ -45,3 +45,7 @@ env/
 # Temporary files
 *.tmp
 *.bak
+
+# Exclude temporary dashboard backups
+dashboard/frontend/src/**/*.backup*
+dashboard/frontend/src/pages/*.backup.jsx

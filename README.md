@@ -361,7 +361,7 @@ CHRONOS was developed collaboratively by a four-member team, with responsibiliti
 |---|---|
 | Jeetu Chaudhary | Distributed infrastructure, Hadoop cluster and UN National Accounts data processing |
 | Mani Mehndiratta | UNCTADstat and OWID crawling, data validation, country harmonisation, Spark processing and repository management |
-| Jaya Sankara Mangapati | MySQL database design, data integration and SQL analytics |
+| Jaya Sankar Mangapati | MySQL database design, data integration and SQL analytics |
 | Aishwarya Mahesh | React dashboard, FastAPI integration and interactive visualisations |
 
 ## 12. Learning Outcomes

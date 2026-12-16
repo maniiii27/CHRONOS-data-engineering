@@ -1,4 +1,3 @@
-
 # CHRONOS Dashboard
 
 The CHRONOS dashboard is the interactive analytical interface for exploring global economic, international trade and technological innovation indicators.
@@ -11,23 +10,13 @@ The CHRONOS dashboard is the interactive analytical interface for exploring glob
 
 ## Project Structure
 
-- `app.py` – FastAPI backend application
 - `frontend/` – React and Vite frontend
-- `requirements.txt` – Python dependencies
+- `backend/app.py` – FastAPI backend application
+- `backend/requirements.txt` – Python dependencies
 
 ## Running the Backend
 
 ```bash
+cd backend
 pip install -r requirements.txt
 uvicorn app:app --host 0.0.0.0 --port 8000
-```
-
-## Running the Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-The dashboard connects to the centralised CHRONOS MySQL database. Configure database credentials using environment variables. Never commit passwords, tokens or `.env` files.
